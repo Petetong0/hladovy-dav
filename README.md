@@ -26,7 +26,7 @@ Většina nápadů umře, protože začínají nápadem, ne poptávkou. Hladový
 git clone https://github.com/Petetong0/hladovy-dav.git
 cp -r hladovy-dav/skills/hladovy-dav ~/.claude/skills/
 ```
-**Claude.ai / aplikace** — stáhni `hladovy-dav.zip` z Releases a nahraj v *Nastavení → Capabilities → Skills*.
+**Claude.ai / aplikace** — stáhni [`hladovy-dav.zip`](download/hladovy-dav.zip) a nahraj v *Nastavení → Capabilities → Skills*.
 
 ### Použití
 > „Najdi mi, za co jsou ochotni platit řemeslníci na Moravě."
@@ -54,7 +54,7 @@ Most ideas die because they start with an idea instead of demand. Hungry Crowd f
 git clone https://github.com/Petetong0/hladovy-dav.git
 cp -r hladovy-dav/skills/hungry-crowd ~/.claude/skills/
 ```
-**Claude.ai / apps** — download `hungry-crowd.zip` from Releases and upload it in *Settings → Capabilities → Skills*.
+**Claude.ai / apps** — download [`hungry-crowd.zip`](download/hungry-crowd.zip) and upload it in *Settings → Capabilities → Skills*.
 
 ### Usage
 > "Find what dentists in the UK will pay for."
